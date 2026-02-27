@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #ffffff;
+}
+
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+p {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 75px);
+    gap: 10px;
+    margin: 0 auto 20px auto;
+    justify-content: center;
+}
+
+.card {
+    width: 75px;
+    height: 75px;
+    background-color: #d12fd1; /* Color morado de tu imagen */
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s;
+}
+
+/* Estilos de la imagen del personaje dentro de la carta */
+.card img {
+    width: 80%;
+    height: 80%;
+    display: none; /* Oculta la imagen hasta que se voltee */
+    pointer-events: none; /* Evita errores al hacer clic en la imagen */
+}
+
+/* Cuando la carta es volteada */
+.card.flipped {
+    background-color: #f0f0f0;
+    border: 2px solid #d12fd1;
+    cursor: default;
+}
+
+.card.flipped img {
+    display: block; /* Muestra la imagen */
+}
+
+.score-text {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+#restart-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    cursor: pointer;
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 2px;
+}
+
+#restart-btn:hover {
+    background-color: #e0e0e0;
+}
